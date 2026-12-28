@@ -17,7 +17,7 @@
 
 [![Baixar o GCC Finance](https://img.shields.io/badge/Baixar-GCC%20Finance%20v2.0.64-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/financeiro-v2.0.64/CiaDoMedico-Financeiro-v2.0.64.zip)
 &nbsp;
-[![Baixar o GCC Produção](https://img.shields.io/badge/Baixar-GCC%20Produ%C3%A7%C3%A3o%20v1.2.53-059669?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/convenios-v1.2.53/CiaDoMedico-Repasses-v1.2.53.zip)
+[![Baixar o GCC Produção](https://img.shields.io/badge/Baixar-GCC%20Produ%C3%A7%C3%A3o%20v1.2.54-059669?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/convenios-v1.2.54/CiaDoMedico-Repasses-v1.2.54.zip)
 
 <sub>Windows 10 ou 11 · cerca de 60 MB cada · todas as versões em <a href="https://github.com/technologyservicesia-center/downloads/releases">Releases</a></sub>
 
