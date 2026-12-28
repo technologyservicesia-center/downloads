@@ -15,7 +15,7 @@
 
 <img src="imagens/logo.png" alt="Cia do Médico" width="320">
 
-[![Baixar o GCC Finance](https://img.shields.io/badge/Baixar-GCC%20Finance%20v2.0.63-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/financeiro-v2.0.63/CiaDoMedico-Financeiro-v2.0.63.zip)
+[![Baixar o GCC Finance](https://img.shields.io/badge/Baixar-GCC%20Finance%20v2.0.64-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/financeiro-v2.0.64/CiaDoMedico-Financeiro-v2.0.64.zip)
 &nbsp;
 [![Baixar o GCC Produção](https://img.shields.io/badge/Baixar-GCC%20Produ%C3%A7%C3%A3o%20v1.2.53-059669?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/convenios-v1.2.53/CiaDoMedico-Repasses-v1.2.53.zip)
 
